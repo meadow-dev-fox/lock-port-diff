@@ -1,0 +1,1 @@
+Compares container listening ports against lockfile changes piped via git diff stdin, reporting mismatches to stderr with a -q quiet mode.
